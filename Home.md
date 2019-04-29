@@ -8,3 +8,13 @@ Welcome to the Zoho.Docs-Client wiki!
 * upload download files folders
 * share files folders
 * explor & Download shared folder
+
+![https://i.postimg.cc/0jX49TPq/ure-Wiz151.png](https://i.postimg.cc/0jX49TPq/ure-Wiz151.png)
+
+![https://i.postimg.cc/vmv3QJtS/ure-Wiz152.png](https://i.postimg.cc/vmv3QJtS/ure-Wiz152.png)
+
+![https://i.postimg.cc/g2mgfcv6/ure-Wiz153.png](https://i.postimg.cc/g2mgfcv6/ure-Wiz153.png)
+
+![https://i.postimg.cc/qBQq8j1V/ure-Wiz155.png](https://i.postimg.cc/qBQq8j1V/ure-Wiz155.png)
+
+![https://i.postimg.cc/WzJx6Btn/image.png](https://i.postimg.cc/WzJx6Btn/image.png)
