@@ -9,6 +9,9 @@ Welcome to the Zoho.Docs-Client wiki!
 * share files folders
 * explor & Download shared folder
 
+`Download:`
+[https://github.com/jamesheck2019/Zoho.Docs-Client/releases](https://github.com/jamesheck2019/Zoho.Docs-Client/releases)
+
 ![https://i.postimg.cc/0jX49TPq/ure-Wiz151.png](https://i.postimg.cc/0jX49TPq/ure-Wiz151.png)
 
 ![https://i.postimg.cc/vmv3QJtS/ure-Wiz152.png](https://i.postimg.cc/vmv3QJtS/ure-Wiz152.png)
