@@ -9,7 +9,7 @@
 `Download:`
 [https://github.com/jamesheck2019/Zoho.Docs-Client/releases](https://github.com/jamesheck2019/Zoho.Docs-Client/releases)
 
-![https://i.postimg.cc/BZVLSzHn/ure-Wiz309.png](https://i.postimg.cc/BZVLSzHn/ure-Wiz309.png)
+![https://i.postimg.cc/4xtKM5kP/huh.png](https://i.postimg.cc/4xtKM5kP/huh.png)
 
 ![https://i.postimg.cc/vmv3QJtS/ure-Wiz152.png](https://i.postimg.cc/vmv3QJtS/ure-Wiz152.png)
 
