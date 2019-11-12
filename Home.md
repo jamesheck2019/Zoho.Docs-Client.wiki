@@ -1,13 +1,10 @@
-Welcome to the Zoho.Docs-Client wiki!
+**Client to manage your files in Zoho.Docs**
 
-* software to manage your files in Zoho.Docs
-* copy files folders
-* move files folders
-* rename files folders
-* delete files folders
-* upload download files folders
+* files folders copy, move, rename, delete, create
+* upload download files folders with progress tracking and cancellation ability 
 * share files folders
-* explor & Download shared folder
+* explore & Download shared folder
+* generate direct file url (hotlinking)
 
 `Download:`
 [https://github.com/jamesheck2019/Zoho.Docs-Client/releases](https://github.com/jamesheck2019/Zoho.Docs-Client/releases)
