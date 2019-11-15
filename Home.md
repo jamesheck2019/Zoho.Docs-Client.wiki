@@ -1,10 +1,10 @@
 **Client to manage your files in Zoho.Docs**
 
-* files folders copy, move, rename, delete, create
-* upload download files folders with progress tracking and cancellation ability 
-* share files folders
-* explore & Download shared folder
-* generate direct file url (hotlinking)
+* [x] copy, move, rename, delete, create files/folders 
+* [x] upload download files folders with progress tracking and cancellation ability 
+* [x] share files folders and generate url
+* [x] explore & Download shared folder and extract contains files
+* [x] generate direct file url (hotlinking)
 
 `Download:`
 [https://github.com/jamesheck2019/Zoho.Docs-Client/releases](https://github.com/jamesheck2019/Zoho.Docs-Client/releases)
