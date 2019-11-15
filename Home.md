@@ -5,6 +5,7 @@
 * [x] share files folders and generate url
 * [x] explore & Download shared folder and extract contains files
 * [x] generate direct file url (hotlinking)
+* [x] upload by drag n drop
 
 `Download:`
 [https://github.com/jamesheck2019/Zoho.Docs-Client/releases](https://github.com/jamesheck2019/Zoho.Docs-Client/releases)
